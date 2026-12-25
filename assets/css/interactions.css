@@ -26,9 +26,11 @@ html:has(.modal:popover-open){overflow:hidden}
 .hambMenu{display:none;border:0}
 .hambMenu summary{padding:0;min-height:42px;justify-content:center}
 .hambMenu summary svg{color:var(--text)}
+.hambMenu[open] svg{transform:none}
 .hambMenu[open] summary svg{transform:none;color:var(--accent)}
 .hambMenu .miniMenu{display:grid;position:absolute;top:100%;inset-inline:0;background:var(--bg);box-shadow:0 25px 32px #1b17291a;padding:16px 5% 32px;gap:5px;max-height:calc(100dvh - var(--nav));overflow:auto}
 .hambMenu .miniMenu a{min-height:44px;display:flex;align-items:center}
+.hambMenu .miniMenu .menuSign{font-weight:700;margin-top:6px;padding-top:6px;min-height:50px;border-top:1px solid var(--line)}
 .hambMenu .miniMenu .btn{margin-top:14px;justify-content:center}
 @media(max-width:1050px){.hambMenu{display:block}}
 label.textBtn{display:inline-flex;align-items:center;margin:0;cursor:pointer;font-size:.95rem}
@@ -74,6 +76,7 @@ label.specialist:has(:checked)>span:last-child{opacity:1}
 .pick span{flex:1}.pick small{display:block;font-weight:400;line-height:1.45}
 .pick .go{color:var(--muted)}
 [dir=rtl] .flip{transform:scaleX(-1)}
+@media(max-width:380px){.tb .tag{white-space:normal;text-align:start;border-radius:14px;font-size:.75rem}.ws .tb td,[dir=rtl] .ws .tb td{gap:8px}.ws .tb td:before{max-width:38%}}
 @media(max-width:510px){.modal,.sheet{padding:26px 20px}.modal h2,.sheet h1,[dir=rtl] .sheet h1{font-size:1.65rem}}
 
 /* Booking steps */
